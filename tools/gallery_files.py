@@ -4,6 +4,7 @@
     python3 tools/gallery_files.py lock            # (re)write the lock from lessons.json's release; review the diff, commit it
     python3 tools/gallery_files.py fetch <site>    # build: download, verify, write <site>/gallery/files/<id>.ega.bin
     ... [--from <dir>]                             # read the release files from a folder instead of downloading
+    ... [--set guides]                             # the same for /guides/ (src/guides/guides.json, guides.lock.json, egatari/guides)
 
 Standard library only. No lesson file is committed here: the build downloads the
 play-only files of the pinned egatari/examples release and refuses any byte that
@@ -27,6 +28,12 @@ ROOT = Path(__file__).resolve().parent.parent
 LESSONS = ROOT / "src" / "gallery" / "lessons.json"
 LOCK = ROOT / "src" / "gallery" / "samples.lock.json"
 REPO = "egatari/examples"
+LIST_KEY = "lessons"
+OUT_DIR = "gallery"
+SETS = {
+    "gallery": (ROOT / "src" / "gallery" / "lessons.json", ROOT / "src" / "gallery" / "samples.lock.json", "egatari/examples", "lessons", "gallery"),
+    "guides": (ROOT / "src" / "guides" / "guides.json", ROOT / "src" / "guides" / "guides.lock.json", "egatari/guides", "guides", "guides"),
+}
 ID_RE = re.compile(r"^[a-z0-9][a-z0-9-]{0,63}$")
 HEX_RE = re.compile(r"^[0-9a-f]{64}$")
 MAX = 25 * 1024 * 1024
@@ -62,7 +69,9 @@ def write_lock(src: Path | None) -> int:
     sums_bytes = get(tag, "SHA256SUMS", src)
     sums = sums_of(sums_bytes.decode("utf-8"))
     lessons = []
-    for lesson in data["lessons"]:
+    for lesson in data[LIST_KEY]:
+        if not lesson.get("play"):
+            continue
         lid, file = lesson["id"], lesson["play"]
         if not ID_RE.match(lid):
             raise SystemExit(f"error: id {lid!r} is not [a-z0-9-]")
@@ -80,16 +89,16 @@ def fetch(site: Path, src: Path | None) -> int:
     lock = json.loads(LOCK.read_text(encoding="utf-8"))
     data = json.loads(LESSONS.read_text(encoding="utf-8"))
     if lock["tag"] != data["release"]:
-        raise SystemExit(f"error: the lock pins {lock['tag']} but lessons.json says {data['release']}: run `python3 tools/gallery_files.py lock`")
+        raise SystemExit(f"error: the lock pins {lock['tag']} but lessons.json says {data['release']}: run `python3 tools/gallery_files.py lock` (with the same --set)")
     pinned = {x["id"] for x in lock["lessons"]}
-    missing = [x["id"] for x in data["lessons"] if x["id"] not in pinned]
+    missing = [x["id"] for x in data[LIST_KEY] if x.get("play") and x["id"] not in pinned]
     if missing:
         raise SystemExit(f"error: not in the lock: {', '.join(missing)}")
     sums_bytes = get(lock["tag"], "SHA256SUMS", src)
     if sha(sums_bytes) != lock["sums"]:
         raise SystemExit(f"error: SHA256SUMS of {lock['tag']} differs from the lock")
     sums = sums_of(sums_bytes.decode("utf-8"))
-    out = site / "gallery" / "files"
+    out = site / OUT_DIR / "files"
     out.mkdir(parents=True, exist_ok=True)
     for x in lock["lessons"]:
         if not ID_RE.match(x["id"]) or not HEX_RE.match(x["sha256"]) or not 0 < x["size"] <= MAX:
@@ -105,7 +114,14 @@ def fetch(site: Path, src: Path | None) -> int:
 
 
 def main(argv: list[str]) -> int:
+    global LESSONS, LOCK, REPO, LIST_KEY, OUT_DIR
     src = None
+    if "--set" in argv:
+        i = argv.index("--set")
+        if argv[i + 1] not in SETS:
+            raise SystemExit(f"error: --set is one of {sorted(SETS)}")
+        LESSONS, LOCK, REPO, LIST_KEY, OUT_DIR = SETS[argv[i + 1]]
+        del argv[i:i + 2]
     if "--from" in argv:
         i = argv.index("--from")
         src = Path(argv[i + 1])

@@ -259,6 +259,22 @@ a:hover { text-decoration-thickness: 2px; }
 .lang { display: inline-block; font-size: 1rem; font-weight: 700; line-height: 1.4; border: 1.5px solid currentColor; border-radius: 4px; padding: 0 .4em; margin-left: .4em; vertical-align: .12em; color: var(--muted); }
 .card ul { list-style: none; padding: 0; margin: .25rem 0 0; display: grid; gap: .3rem; font-size: 1rem; }
 .card .soon { color: var(--muted); }
+/* /guides/ (tools/build-guides.py) */
+.guide-notice { max-width: var(--measure); margin: 1.5rem 0 0; padding: 1rem 1.25rem 1rem 2.5rem; border-left: 4px solid var(--brand); background: var(--brand-wash); border-radius: 0 8px 8px 0; font-weight: 700; }
+.guide-notice li + li { margin-top: .35rem; }
+.procs { display: grid; gap: 3rem 2rem; margin-top: 2rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); align-items: start; }
+.proc .cards.one, .older .cards { grid-template-columns: 1fr; }
+.proc h3 { font-size: 1.375rem; margin: 0; }
+.proc .sub { margin: .25rem 0 1rem; }
+.proc .card h4 { margin-top: .75rem; }
+.proc .planned { color: var(--muted); margin: 0; }
+.guide .meta { display: grid; grid-template-columns: auto 1fr; gap: .2rem .9rem; margin: .25rem 0 .5rem; font-size: .9375rem; }
+.guide .meta dt { color: var(--muted); }
+.guide .meta dd { margin: 0; }
+.guide .old { font-weight: 700; margin: 0 0 .5rem; }
+.older { margin-top: 1.5rem; }
+.older summary { cursor: pointer; color: var(--muted); }
+.older .cards { margin-top: 1rem; }
 .note { max-width: var(--measure); color: var(--muted); font-size: 1rem; margin: 0; }
 .gsec h2 + .cards { margin-top: 2rem; }
 .gsec .ggroup { font-size: 1.25rem; line-height: 1.5; color: var(--brand); margin: 2.5rem 0 1.25rem; padding-bottom: .4rem; border-bottom: 1px solid var(--line); }

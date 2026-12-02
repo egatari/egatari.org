@@ -1,0 +1,28 @@
+{
+  "release": null,
+  "download_base": "https://github.com/egatari/guides/releases/download/",
+  "procedures": [
+    {
+      "id": "income-tax-return",
+      "title": "確定申告書を作る",
+      "agency": "国税庁",
+      "official": {"name": "確定申告書等作成コーナー", "url": "https://www.keisan.nta.go.jp/"},
+      "planned": "令和8年分の手引きが出たら作ります（2027 年 1 月ごろ）。"
+    },
+    {
+      "id": "income-tax-smartphone",
+      "title": "スマホで確定申告する",
+      "agency": "国税庁",
+      "official": {"name": "確定申告書等作成コーナー", "url": "https://www.keisan.nta.go.jp/"},
+      "planned": "令和8年分の手引きが出たら作ります。"
+    },
+    {
+      "id": "consumption-tax-return",
+      "title": "消費税の申告書を作る",
+      "agency": "国税庁",
+      "official": {"name": "確定申告書等作成コーナー", "url": "https://www.keisan.nta.go.jp/"},
+      "planned": "令和8年分の手引きが出たら作ります。"
+    }
+  ],
+  "guides": []
+}
