@@ -1,6 +1,6 @@
 {
-  "release": "samples-v0.6.19",
-  "download_base": "https://github.com/egatari/examples/releases/download/samples-v0.6.19/",
+  "release": "samples-v0.6.24",
+  "download_base": "https://github.com/egatari/examples/releases/download/samples-v0.6.24/",
   "sections": [
     {
       "id": "intro",
@@ -260,6 +260,16 @@
       "play": "security-training.play.ega.html",
       "cover": "covers/security-training.webp",
       "playUrl": "/gallery/play/?id=security-training"
+    },
+    {
+      "id": "kintai-howto",
+      "title": "勤怠システムの使い方",
+      "section": "business",
+      "lang": "ja",
+      "portable": "kintai-howto.ega.html",
+      "play": "kintai-howto.play.ega.html",
+      "cover": "covers/kintai-howto.webp",
+      "playUrl": "/gallery/play/?id=kintai-howto"
     },
     {
       "id": "city-budget-ja",
