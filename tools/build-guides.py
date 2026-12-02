@@ -44,7 +44,7 @@ FOOT = _gallery.FOOT
 NOTICE = [
     "国や公的機関が作ったものではありません。",
     "画面は各機関の手引きのものです。実際の画面と違うことがあります。",
-    "手続きの内容と最新の案内は、各機関の公式のページで確かめてください。",
+    "手続きの内容と最新の案内は、各機関の公式ページで確かめてください。",
 ]
 
 
@@ -116,7 +116,7 @@ def main() -> int:
         mine = [g for g in data["guides"] if g["procedure"] == p["id"]]
         mine.sort(key=lambda g: g["retrieved"], reverse=True)
         parts.append(f'      <section class="proc" aria-labelledby="h-{pid}">\n        <h3 id="h-{pid}">{escape(p["title"])}</h3>\n')
-        parts.append(f'        <p class="sub">公式のページ：<a href="{escape(p["official"]["url"])}">{escape(p["official"]["name"])}</a>（{escape(p["agency"])}）</p>\n')
+        parts.append(f'        <p class="sub">公式ページ：<a href="{escape(p["official"]["url"])}">{escape(p["official"]["name"])}</a>（{escape(p["agency"])}）</p>\n')
         if not mine:
             parts.append(f'        <p class="planned">準備中：{escape(p.get("planned", ""))}</p>\n')
         else:
