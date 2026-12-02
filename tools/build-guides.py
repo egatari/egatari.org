@@ -116,7 +116,7 @@ def main() -> int:
         mine = [g for g in data["guides"] if g["procedure"] == p["id"]]
         mine.sort(key=lambda g: g["retrieved"], reverse=True)
         parts.append(f'      <section class="proc" aria-labelledby="h-{pid}">\n        <h3 id="h-{pid}">{escape(p["title"])}</h3>\n')
-        parts.append(f'        <p class="sub">{escape(p["agency"])}・公式：<a href="{escape(p["official"]["url"])}">{escape(p["official"]["name"])}</a></p>\n')
+        parts.append(f'        <p class="sub">公式のページ：<a href="{escape(p["official"]["url"])}">{escape(p["official"]["name"])}</a>（{escape(p["agency"])}）</p>\n')
         if not mine:
             parts.append(f'        <p class="planned">準備中：{escape(p.get("planned", ""))}</p>\n')
         else:
