@@ -18,6 +18,8 @@ Pages written:
 
 guides.json:
 - retake: the line about re-making the guides for the next tax year.
+- show_planned: list procedures that have no guide yet (as 「準備中」). Off until
+  the owner decides to announce them.
 - procedures: one per procedure, in the order shown (id, title, agency,
   official {name, url}, planned: the line shown while it has no guide).
 - guides: one per guide and edition (id, procedure, edition, portable, play,
@@ -63,7 +65,12 @@ def head(title: str, description: str) -> str:
     )
 
 
-FOOT = _gallery.FOOT
+FOOT = _gallery.FOOT.replace(
+    "サイトの文と画像は CC BY 4.0（ロゴを除く）",
+    "サイトの文と画像は CC BY 4.0（ロゴと、ガイドの画面を除く）。ガイドの画面は各機関の手引きを加工したもので、"
+    'それぞれの利用規約によります（<a href="/guides/sources/">出典と利用規約</a>）',
+)
+assert FOOT != _gallery.FOOT, "the gallery footer changed: update the guides footer"
 
 NOTICE = [
     "国や公的機関が作ったものではありません。",
@@ -137,6 +144,8 @@ def page_top(data: dict, procs: dict) -> str:
     for p in data["procedures"]:
         pid = escape(p["id"])
         mine = sorted((g for g in data["guides"] if g["procedure"] == p["id"]), key=lambda g: g["retrieved"], reverse=True)
+        if not mine and not data.get("show_planned"):
+            continue   # a procedure without a guide is not listed until the owner decides to announce it (show_planned)
         parts.append(f'      <section class="proc" aria-labelledby="h-{pid}">\n        <h3 id="h-{pid}">{escape(p["title"])}</h3>\n')
         parts.append(f'        <p class="sub">公式ページ：<a href="{escape(p["official"]["url"])}">{escape(p["official"]["name"])}</a>（{escape(p["agency"])}）</p>\n')
         if not mine:
