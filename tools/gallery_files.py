@@ -70,7 +70,7 @@ def write_lock(src: Path | None) -> int:
     sums = sums_of(sums_bytes.decode("utf-8"))
     lessons = []
     for lesson in data[LIST_KEY]:
-        if not lesson.get("play"):
+        if not lesson.get("play") or lesson.get("draft"):
             continue
         lid, file = lesson["id"], lesson["play"]
         if not ID_RE.match(lid):
@@ -91,7 +91,7 @@ def fetch(site: Path, src: Path | None) -> int:
     if lock["tag"] != data["release"]:
         raise SystemExit(f"error: the lock pins {lock['tag']} but lessons.json says {data['release']}: run `python3 tools/gallery_files.py lock` (with the same --set)")
     pinned = {x["id"] for x in lock["lessons"]}
-    missing = [x["id"] for x in data[LIST_KEY] if x.get("play") and x["id"] not in pinned]
+    missing = [x["id"] for x in data[LIST_KEY] if x.get("play") and not x.get("draft") and x["id"] not in pinned]
     if missing:
         raise SystemExit(f"error: not in the lock: {', '.join(missing)}")
     sums_bytes = get(lock["tag"], "SHA256SUMS", src)

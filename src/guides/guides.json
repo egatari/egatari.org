@@ -1,28 +1,148 @@
 {
   "release": null,
   "download_base": "https://github.com/egatari/guides/releases/download/",
+  "retake": "国税庁の令和8年分の手引きが出たら（例年 1 月ごろ）、画面を撮り直して、令和8年分のガイドとして出します。そのときに、暗証番号の桁など、年分で変わり得る所を手引きと読み合わせます。",
   "procedures": [
     {
       "id": "income-tax-return",
       "title": "確定申告書を作る",
       "agency": "国税庁",
-      "official": {"name": "確定申告書等作成コーナー", "url": "https://www.keisan.nta.go.jp/"},
+      "official": {
+        "name": "確定申告書等作成コーナー",
+        "url": "https://www.keisan.nta.go.jp/"
+      },
       "planned": "令和8年分の手引きが出たら作ります（2027 年 1 月ごろ）。"
     },
     {
       "id": "income-tax-smartphone",
       "title": "スマホで確定申告する",
       "agency": "国税庁",
-      "official": {"name": "確定申告書等作成コーナー", "url": "https://www.keisan.nta.go.jp/"},
+      "official": {
+        "name": "確定申告書等作成コーナー",
+        "url": "https://www.keisan.nta.go.jp/"
+      },
       "planned": "令和8年分の手引きが出たら作ります。"
     },
     {
       "id": "consumption-tax-return",
       "title": "消費税の申告書を作る",
       "agency": "国税庁",
-      "official": {"name": "確定申告書等作成コーナー", "url": "https://www.keisan.nta.go.jp/"},
+      "official": {
+        "name": "確定申告書等作成コーナー",
+        "url": "https://www.keisan.nta.go.jp/"
+      },
       "planned": "令和8年分の手引きが出たら作ります。"
     }
   ],
-  "guides": []
+  "guides": [
+    {
+      "id": "income-tax-return-r07",
+      "procedure": "income-tax-return",
+      "edition": "令和7年分",
+      "draft": "令和7年分の手引きで作った型です。公開するのは、令和8年分の手引きで撮り直したものです。",
+      "portable": "income-tax-return-r07.ega.html",
+      "play": "income-tax-return-r07.play.ega.html",
+      "source": {
+        "name": "令和７年分 パソコンご利用ガイド 確定申告書等作成コーナー",
+        "url": "https://www.nta.go.jp/taxes/shiraberu/shinkoku/kakutei/pdf/r07/sakukonatebiki/pc.pdf"
+      },
+      "retrieved": "2026-12-04",
+      "review": "令和8年分の手引きが出たら撮り直す",
+      "terms": [
+        "nta"
+      ],
+      "sources": [
+        {
+          "name": "令和７年分 パソコンご利用ガイド 確定申告書等作成コーナー",
+          "agency": "国税庁",
+          "url": "https://www.nta.go.jp/taxes/shiraberu/shinkoku/kakutei/pdf/r07/sakukonatebiki/pc.pdf",
+          "retrieved": [
+            "2026-12-01",
+            "2026-12-04"
+          ],
+          "use": "画面を切り抜き、番号の丸と説明を加えた（加工）。氏名・金額は手引きの記入例"
+        },
+        {
+          "name": "作成コーナーで『給与所得』を入力したい（マイナポータル連携をしない方）",
+          "agency": "国税庁（e-Tax）",
+          "url": "https://www.e-tax.nta.go.jp/toiawase/faq/nyuryoku/01_1.pdf",
+          "retrieved": [
+            "2026-12-04"
+          ],
+          "use": "入力の画面から欄だけを切り出し、記号の丸を消した（加工）"
+        },
+        {
+          "name": "令和７年分 給与所得の源泉徴収票等の法定調書の作成と提出の手引",
+          "agency": "国税庁",
+          "url": "https://www.nta.go.jp/publication/pamph/hotei/tebiki2025/PDF/02.pdf",
+          "retrieved": [
+            "2026-12-04"
+          ],
+          "use": "記載例の値だけを使い、源泉徴収票の図はコードで描いた（架空の例）"
+        },
+        {
+          "name": "スマホとマイナンバーカードでe-Tax！",
+          "agency": "国税庁",
+          "url": "https://www.nta.go.jp/taxes/shiraberu/shinkoku/tokushu/smartphone-mynaportal-etax/",
+          "retrieved": [
+            "2026-12-04"
+          ],
+          "use": "文をもとに説明を書いた"
+        },
+        {
+          "name": "確定申告書等作成コーナー よくある質問（本人確認のエラー）",
+          "agency": "国税庁",
+          "url": "https://www.keisan.nta.go.jp/r7yokuaru/cat1/cat12/cat121/cid998.html",
+          "retrieved": [
+            "2026-12-04"
+          ],
+          "use": "文をもとに説明を書いた"
+        },
+        {
+          "name": "確定申告書等作成コーナー よくある質問（利用者識別番号・暗証番号）",
+          "agency": "国税庁",
+          "url": "https://www.keisan.nta.go.jp/r7yokuaru/cat1/cat12/cat122/cat1221/cid348.html",
+          "retrieved": [
+            "2026-12-04"
+          ],
+          "use": "文をもとに説明を書いた"
+        }
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "id": "nta",
+      "agency": "国税庁",
+      "covers": "国税庁ホームページ、確定申告書等作成コーナー、e-Tax ホームページ",
+      "terms": {
+        "name": "国税庁ホームページ利用規約（公共データ利用規約 第1.0版）",
+        "url": "https://www.nta.go.jp/chuijiko/copy.htm"
+      },
+      "verdict": "使う",
+      "keep": [
+        "出典を書く。加工したものは「加工して作成」と書く",
+        "国や国税庁が作ったように見せない",
+        "シンボルマーク・ロゴ・キャラクター（e-Tax のキャラクターを含む）は使わない",
+        "他の人の申告を代わりにする方法は説明しない（税理士法）"
+      ],
+      "checked": "2026-12-04"
+    }
+  ],
+  "excluded": [
+    {
+      "service": "マイナポータル（マイナポータルアプリ）",
+      "agency": "デジタル庁",
+      "reason": "マイナアプリ等利用規約 8. がマニュアルの複製・改変・頒布を禁じている",
+      "instead": "マイナポータルとの連携の所は、公式の案内へのリンクだけにする。画面は使わない",
+      "checked": "2026-12-02"
+    },
+    {
+      "service": "e-Gov 電子申請",
+      "agency": "デジタル庁",
+      "reason": "サービス利用規約 第 8 条",
+      "instead": "ガイドを作らない",
+      "checked": "2026-12-02"
+    }
+  ]
 }

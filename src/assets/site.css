@@ -275,6 +275,26 @@ a:hover { text-decoration-thickness: 2px; }
 .older { margin-top: 1.5rem; }
 .older summary { cursor: pointer; color: var(--muted); }
 .older .cards { margin-top: 1rem; }
+.guide .draft { justify-self: start; width: fit-content; display: inline-block; margin: 0 0 .5rem; padding: 0 .5em; border: 1.5px solid var(--sun); border-radius: 4px; color: var(--sun); font-weight: 700; font-size: .9375rem; }
+.draft-note { max-width: var(--measure); margin: 1rem 0 0; padding: .75rem 1rem; border: 2px dashed var(--sun); border-radius: 8px; }
+.crumbs { font-size: .9375rem; color: var(--muted); margin: 0 0 1rem; }
+.measure { max-width: var(--measure); }
+.play-links { list-style: none; padding: 0; margin: 1rem 0 0; display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; align-items: center; }
+.table-scroll { overflow-x: auto; margin-top: 1.25rem; }
+.src-table { border-collapse: collapse; width: 100%; min-width: 36rem; font-size: .9375rem; }
+.src-table th, .src-table td { text-align: left; vertical-align: top; padding: .6rem .75rem; border-bottom: 1px solid var(--line); }
+.src-table thead th { color: var(--muted); font-weight: 700; border-bottom-width: 2px; }
+.src-table ul { margin: 0; padding-left: 1.1em; }
+.src-table a { overflow-wrap: anywhere; }
+.src-table .nw { white-space: nowrap; }
+@media (max-width: 40rem) {
+  .src-table { min-width: 0; }
+  .src-table thead { display: none; }
+  .src-table tr { display: block; padding: .75rem 0; border-bottom: 1px solid var(--line); }
+  .src-table th, .src-table td { display: block; border: 0; padding: .15rem 0; }
+  .src-table td[data-label]::before { content: attr(data-label) "："; color: var(--muted); font-size: .875rem; }
+  .src-table .nw { white-space: normal; }
+}
 .note { max-width: var(--measure); color: var(--muted); font-size: 1rem; margin: 0; }
 .gsec h2 + .cards { margin-top: 2rem; }
 .gsec .ggroup { font-size: 1.25rem; line-height: 1.5; color: var(--brand); margin: 2.5rem 0 1.25rem; padding-bottom: .4rem; border-bottom: 1px solid var(--line); }
