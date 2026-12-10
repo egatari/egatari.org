@@ -7,7 +7,7 @@ on:
       spec_tag:
         description: "egatari-spec tag to build the specification from"
         required: false
-        default: "wd-2026-11-15"
+        default: "wd-2026-12-01"
 
 permissions:
   contents: read
@@ -17,7 +17,7 @@ permissions:
   pages: read
 
 env:
-  SPEC_TAG: ${{ github.event.inputs.spec_tag || 'wd-2026-11-15' }}
+  SPEC_TAG: ${{ github.event.inputs.spec_tag || 'wd-2026-12-01' }}
   # Egatari Studio commit whose glossary (docs/terms.json) and lint-terms.mjs check
   # the site's wording. Move to the v0.6.11 tag once it exists.
   STUDIO_TERMS_SHA: b7e4f1a3e4f461c4fa3d234546d3f934e2382a6e  # Egatari Studio v0.6.16
