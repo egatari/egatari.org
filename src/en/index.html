@@ -32,12 +32,13 @@
       <p class="eyebrow">Egatari (picture-telling)</p>
       <h1 class="headline">One file for everyone with something to tell.</h1>
       <p class="lead">Egatari is a format that bundles slides, script, audio and a book into a single HTML file. It plays in any browser, and generative AI can write and edit it.</p>
+      <p class="start-guide">New to Egatari? Start with the guidebook <a href="/gallery/play/?id=studio-howto" hreflang="ja">Getting started with Studio</a> (in Japanese).</p>
       <div class="actions">
         <a class="btn btn-primary" href="https://studio.egatari.org/?lang=en">Open the editor</a>
         <a class="btn btn-secondary" href="/gallery/" hreflang="ja">See the samples</a>
       </div>
       <figure class="intro-video">
-        <video controls playsinline preload="none" poster="/assets/video/egatari-intro-en-30s-poster.jpg" width="1920" height="1080" aria-label="Intro video (30 seconds): paste the AI’s reply and the slides are made, the AI fixes overflows too, and you can present as is or play it with audio">
+        <video controls playsinline preload="none" poster="/assets/video/egatari-intro-en-30s-poster.jpg" width="1920" height="1080" aria-label="Intro video (30 seconds): paste the AI’s output and the slides are made, the AI fixes overflows too, and you can present as is or play it with audio">
           <source src="/assets/video/egatari-intro-en-30s.mp4" type="video/mp4">
         </video>
         <figcaption>Intro video (30 seconds, with sound)</figcaption>
@@ -85,7 +86,7 @@
           <p class="who">For engineers</p>
           <h3>A compiler for slides</h3>
           <p>The quality check inspects the source, and the build turns it into one file with the player inside. Parts are pinned by version and hash.</p>
-          <pre class="view code" role="img" aria-label="The source of a slide, and the commands for the quality check and the build"><span class="d">&lt;!-- egatari-intro-en/deck.html --&gt;</span>
+          <pre class="view code" role="img" aria-label="The HTML of a slide, and the commands for the quality check and the build"><span class="d">&lt;!-- egatari-intro-en/deck.html --&gt;</span>
 &lt;section class="slide"&gt;
   &lt;h2&gt;Anywhere there is a browser&lt;/h2&gt;
   &lt;m-cards layout="grid"&gt;…&lt;/m-cards&gt;
@@ -105,7 +106,7 @@
     <div class="wrap split">
       <div class="sec-body">
         <h2 id="s-ai">Write it with generative AI, fix it with the quality check</h2>
-        <p>Tell an AI chatbot (ChatGPT, Gemini, Claude and others) your topic, and it writes the source of an Egatari file. The quality check looks for text that overflows, text that is too small, color contrast and the alt text of images, and writes the fix request for the AI.</p>
+        <p>Copy the instructions from “New…” in the editor, paste them into an AI chatbot (ChatGPT, Gemini, Claude and others) and tell it your topic: it writes the slides and script of an Egatari file. Paste the AI’s output into the editor and it becomes the file. The quality check looks for text that overflows, text that is too small, color contrast and the alt text of images, and writes the fix request for the AI.</p>
       </div>
       <figure class="shot">
         <img src="/assets/sections/en/03.webp" width="1400" height="902" loading="lazy" decoding="async"
@@ -120,7 +121,7 @@
       <div class="sec-body">
         <h2 id="s-parts">More parts, more ways to express</h2>
         <p>New figures and animations are added to the parts library as parts. What one person made with generative AI, the next person can use as it is. Egatari’s first parts, too, came from the slides of a research talk.</p>
-        <div class="stat"><div><b>55</b><span>parts (parts library 2.15.0)</span></div></div>
+        <div class="stat"><div><b>63</b><span>parts (parts library 2.27.2)</span></div></div>
       </div>
     </div>
   </section>
@@ -145,11 +146,15 @@
         <ol class="routes">
           <li>
             <h3>The editor (nothing to install)</h3>
-            <p>Open <a href="https://studio.egatari.org/?lang=en">studio.egatari.org</a> in Chrome or Edge and make your file right there.</p>
+            <p>Open <a href="https://studio.egatari.org/?lang=en">studio.egatari.org</a> and make your file right there. Chrome or Edge on a computer works best (Safari and iPad can also create and edit Egatari files).</p>
           </li>
           <li>
-            <h3>Generative AI</h3>
-            <p>Add <a href="https://github.com/egatari/egatari-studio#get-started">the Egatari skills</a> to an AI chatbot or to an AI agent (Claude Code, Codex), and it can make Egatari files.</p>
+            <h3>AI chatbot</h3>
+            <p>Copy the instructions from “New…” in the editor and paste them into ChatGPT, Gemini, Claude or another chatbot. A chatbot that accepts skills, such as Claude, can take <a href="https://github.com/egatari/egatari-studio/releases/latest">the skill ZIP</a> (also in the editor under “Help (?) → Download the AI skill”). <a href="https://github.com/egatari/egatari-studio/blob/main/docs/with-claude.md">Steps</a></p>
+          </li>
+          <li>
+            <h3>AI agent</h3>
+            <p>Add <a href="https://github.com/egatari/egatari-studio#get-started">the Egatari skills</a> to Claude Code or Codex, and it can make Egatari files.</p>
           </li>
           <li>
             <h3>Command line</h3>

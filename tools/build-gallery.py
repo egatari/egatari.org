@@ -31,7 +31,7 @@ HEAD = """<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>サンプル：Egatari</title>
-<meta name="description" content="Egatari で作った教材のサンプル。">
+<meta name="description" content="Egatari ファイルのサンプル。">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="/assets/logo/egatari-light.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
@@ -130,7 +130,7 @@ def main() -> int:
     parts = [HEAD]
     parts.append("""  <div class="wrap page-head">
     <h1 class="page-title">サンプル</h1>
-    <p class="page-lead">どれも Egatari で作った教材です。ダウンロードしたファイルは、ブラウザで開けば再生できます。Egatari ファイルは、編集アプリで開くと中を見て直せます。再生専用は、学習者に配るためのファイルで、編集はできません。</p>
+    <p class="page-lead">どれも Egatari で作ったファイルです。ダウンロードしたファイルは、パソコンではブラウザで開けば再生できます。iPhone・iPad では <a href="https://viewer.egatari.org/">Egatari Viewer</a> で開きます。Egatari ファイルは、編集アプリで開くと中を見て直せます。再生専用は、参加者に配るためのファイルで、編集はできません。</p>
     <ul class="toc">
 """)
     for s in sections:

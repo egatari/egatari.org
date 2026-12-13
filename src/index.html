@@ -56,7 +56,7 @@
       </div>
       <p class="start-guide">はじめての方は、ガイドブック<a href="/gallery/play/?id=studio-howto">『Studio で始める絵語り』</a>から。</p>
       <figure class="intro-video">
-        <video controls playsinline preload="none" poster="/assets/video/egatari-intro-30s-poster.jpg" width="1920" height="1080" aria-label="紹介動画（30 秒）：AI の返事を貼るだけでスライドができ、はみ出しも AI が直し、そのまま発表と音声付きの再生ができる">
+        <video controls playsinline preload="none" poster="/assets/video/egatari-intro-30s-poster.jpg" width="1920" height="1080" aria-label="紹介動画（30 秒）：AI の出力を貼るだけでスライドができ、はみ出しも AI が直し、そのまま発表と音声付きの再生ができる">
           <source src="/assets/video/egatari-intro-30s.mp4" type="video/mp4">
         </video>
         <figcaption>紹介動画（30 秒・音声あり）</figcaption>
@@ -90,7 +90,7 @@
         <article class="col center">
           <p class="who">表現者へ</p>
           <h3>発表の機能を備えた HTML</h3>
-          <p>HTML の表現をそのまま使用できます。図はステップで動き、動画にも書き出せます。ファイルの中にリンクを作成でき、本の形にもなります。</p>
+          <p>HTML の表現をそのまま使用できます。図はステップで動き、動画にもエクスポートできます。ファイルの中にリンクを作成でき、本の形にもなります。</p>
           <figure class="view">
             <video data-motion autoplay muted loop playsinline preload="metadata" width="960" height="540"
                    poster="/assets/top/moon-slide.webp"
@@ -103,8 +103,8 @@
         <article class="col">
           <p class="who">技術者へ</p>
           <h3>スライドのコンパイラ</h3>
-          <p>原稿を品質チェックで検査し、プレーヤーを同梱した 1 つのファイルにビルドします。パーツはバージョンとハッシュで固定します。</p>
-          <pre class="view code" role="img" aria-label="スライドの原稿と、品質チェックとビルドのコマンド"><span class="d">&lt;!-- moon-phases/deck.html --&gt;</span>
+          <p>スライドを品質チェックで検査し、プレーヤーを同梱した 1 つのファイルにビルドします。パーツはバージョンとハッシュで固定します。</p>
+          <pre class="view code" role="img" aria-label="スライドの HTML と、品質チェックとビルドのコマンド"><span class="d">&lt;!-- moon-phases/deck.html --&gt;</span>
 &lt;section class="slide"&gt;
   &lt;h2&gt;見える形は、2 つの半分の重なり&lt;/h2&gt;
   &lt;svg viewBox="0 0 1180 420"&gt;…&lt;/svg&gt;
@@ -124,7 +124,7 @@
     <div class="wrap split">
       <div class="sec-body">
         <h2 id="s-ai">生成 AI で作成し、品質チェックで修正する</h2>
-        <p>対話型の生成 AI（ChatGPT・Gemini・Claude など）に題材を伝えると、Egatari ファイルの原稿を作成します。品質チェックが文字のはみ出し・小さすぎる文字・色のコントラスト・画像の代替テキストを検査し、AI への修正依頼の文を作成します。</p>
+        <p>編集アプリの「新規作成…」で指示をコピーし、対話型の生成 AI（ChatGPT・Gemini・Claude など）に貼って題材を伝えると、Egatari ファイルのスライドと台本を作成します。AI の出力を編集アプリに貼ると、ファイルになります。品質チェックが文字のはみ出し・小さすぎる文字・色のコントラスト・画像の代替テキストを検査し、AI への修正依頼の文を作成します。</p>
       </div>
       <figure class="shot">
         <img src="/assets/sections/03.webp" width="1400" height="902" loading="lazy" decoding="async"
@@ -139,7 +139,7 @@
       <div class="sec-body">
         <h2 id="s-parts">パーツが増え、表現の幅が広がる</h2>
         <p>新しい図や動きは、パーツとしてパーツライブラリに取り込まれます。誰かが生成 AI で作成した表現を、次の人がそのまま使用できます。Egatari の最初のパーツも、研究発表のスライドから取り込んだものです。</p>
-        <div class="stat"><div><b>55</b><span>パーツ（パーツライブラリ 2.15.0）</span></div></div>
+        <div class="stat"><div><b>63</b><span>パーツ（パーツライブラリ 2.27.2）</span></div></div>
       </div>
     </div>
   </section>
@@ -164,11 +164,15 @@
         <ol class="routes">
           <li>
             <h3>編集アプリ（インストール不要）</h3>
-            <p>Chrome か Edge で <a href="https://studio.egatari.org/">studio.egatari.org</a> を開き、その場で作成します。</p>
+            <p><a href="https://studio.egatari.org/">studio.egatari.org</a> を開き、その場で作成します。パソコンの Chrome か Edge がおすすめです（Safari・iPad でも Egatari ファイルの作成と編集はできます）。</p>
           </li>
           <li>
-            <h3>生成 AI</h3>
-            <p>対話型 AI や AI エージェント（Claude Code・Codex）に <a href="https://github.com/egatari/egatari-studio#get-started">Egatari のスキル</a>を追加すると、Egatari ファイルを作成できます。</p>
+            <h3>対話型 AI</h3>
+            <p>編集アプリの「新規作成…」で指示をコピーし、ChatGPT・Gemini・Claude などに貼ります。スキルを追加できる AI（Claude など）には、<a href="https://github.com/egatari/egatari-studio/releases/latest">スキルの ZIP</a>（編集アプリの「使い方（?）→ AI のスキルをダウンロード」でも取れます）を追加できます。<a href="https://github.com/egatari/egatari-studio/blob/main/docs/with-claude.ja.md">手順</a></p>
+          </li>
+          <li>
+            <h3>AI エージェント</h3>
+            <p>Claude Code・Codex に <a href="https://github.com/egatari/egatari-studio#get-started">Egatari のスキル</a>を追加すると、Egatari ファイルを作成できます。</p>
           </li>
           <li>
             <h3>コマンドライン</h3>
