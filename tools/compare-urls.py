@@ -3,7 +3,10 @@
 egatari-spec Jekyll build alone (OLD) serves, with identical bytes -- except
 that the spec's own front page moves from "/" (index.html) to "/spec/"
 (spec/index.html) -- and that everything else in NEW is exactly the overlay
-(this repository's src/ directory).
+(this repository's src/ directory). The moved front page is compared with the
+OLD page after tools/spec-front.py's rewrite for its new place (relative links
+to ../, index-less folders to the spec repository at <spec_tag>, canonical to
+/spec/), so it is still a byte-for-byte proof.
 
 The overlay may ADD paths (assets/, gallery/, robots.txt, ...) but may never
 take a path the spec build serves. The one exception is index.html: the
@@ -14,7 +17,7 @@ Usage:
     compare-urls.py --check-overlay <old_site_dir> <overlay_dir>
         Before assembling: fail if the overlay would overwrite any path of
         the spec build (other than index.html), or the moved front page.
-    compare-urls.py <old_site_dir> <new_site_dir> <overlay_dir>
+    compare-urls.py <old_site_dir> <new_site_dir> <overlay_dir> <spec_tag>
         After assembling: the full proof.
 
 Exit status:
@@ -86,7 +89,17 @@ def check_overlay(old_root: Path, overlay_root: Path) -> int:
     return 0
 
 
-def full_proof(old_root: Path, new_root: Path, overlay_root: Path) -> int:
+def moved_front_page(old_bytes: bytes, new_root: Path, spec_tag: str) -> bytes:
+    """The OLD front page as tools/spec-front.py writes it at /spec/."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("spec_front", Path(__file__).with_name("spec-front.py"))
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    mod.CTX.update(site=str(new_root), tag=spec_tag)
+    return mod.rewrite(old_bytes.decode("utf-8")).encode("utf-8")
+
+
+def full_proof(old_root: Path, new_root: Path, overlay_root: Path, spec_tag: str) -> int:
     old_files = list_files(old_root)
     new_files = set(list_files(new_root))
     overlay_files = list_files(overlay_root)
@@ -110,6 +123,8 @@ def full_proof(old_root: Path, new_root: Path, overlay_root: Path) -> int:
             continue
 
         old_bytes = (old_root / rel).read_bytes()
+        if rel == "index.html":
+            old_bytes = moved_front_page(old_bytes, new_root, spec_tag)
         new_bytes = new_file.read_bytes()
         if old_bytes != new_bytes:
             problems.append(
@@ -165,18 +180,18 @@ def main(argv: list[str]) -> int:
         if not (need_dir(old_root, "old site dir") and need_dir(overlay_root, "overlay dir")):
             return 1
         return check_overlay(old_root, overlay_root)
-    if len(args) == 3:
-        old_root, new_root, overlay_root = (Path(a).resolve() for a in args)
+    if len(args) == 4:
+        old_root, new_root, overlay_root = (Path(a).resolve() for a in args[:3])
         if not (
             need_dir(old_root, "old site dir")
             and need_dir(new_root, "new site dir")
             and need_dir(overlay_root, "overlay dir")
         ):
             return 1
-        return full_proof(old_root, new_root, overlay_root)
+        return full_proof(old_root, new_root, overlay_root, args[3])
     print(
         f"usage: {argv[0]} --check-overlay <old_site_dir> <overlay_dir>\n"
-        f"       {argv[0]} <old_site_dir> <new_site_dir> <overlay_dir>",
+        f"       {argv[0]} <old_site_dir> <new_site_dir> <overlay_dir> <spec_tag>",
         file=sys.stderr,
     )
     return 1
