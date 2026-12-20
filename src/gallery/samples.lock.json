@@ -84,6 +84,38 @@
       "lang": "ja"
     },
     {
+      "id": "thunder-face",
+      "file": "thunder-face.play.ega.html",
+      "sha256": "df929ba0dca482831a9054ca6598e4cc17c1523fd8b65908f88fed0e428c31ac",
+      "size": 2740258,
+      "title": "雷までの距離を音で測る（隅の顔）",
+      "lang": "ja"
+    },
+    {
+      "id": "thunder-band",
+      "file": "thunder-band.play.ega.html",
+      "sha256": "fc85e429dbe50085bf3d3e42f6e14b3b2b3ca8678dcb8187a68b20b3f69eb1a0",
+      "size": 2740247,
+      "title": "雷までの距離を音で測る（顔と台詞の帯）",
+      "lang": "ja"
+    },
+    {
+      "id": "heikin-chuouchi",
+      "file": "heikin-chuouchi.play.ega.html",
+      "sha256": "654c2f439939cf7b7e17b9ee61884a199c980a366607174631b435cd517d893b",
+      "size": 1957202,
+      "title": "平均と中央値は「ズレの測り方」で決まる",
+      "lang": "ja"
+    },
+    {
+      "id": "rashomon",
+      "file": "rashomon.play.ega.html",
+      "sha256": "67ef943724a17a6c1ee145dce69ac3e0516a380689031a9e683d2b1bbe979ecc",
+      "size": 5464190,
+      "title": "芥川龍之介「羅生門」を読む",
+      "lang": "ja"
+    },
+    {
       "id": "bayes",
       "file": "bayes.play.ega.html",
       "sha256": "72b7bc4b3b3d499e347220a34d82b918a0e2f082acebe7078e07b47cdba0db99",

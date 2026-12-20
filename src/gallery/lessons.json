@@ -151,6 +151,54 @@
       "subject": "情報"
     },
     {
+      "id": "thunder-face",
+      "title": "雷までの距離を音で測る（隅の顔）",
+      "section": "teaching",
+      "lang": "ja",
+      "portable": "thunder-face.ega.html",
+      "play": "thunder-face.play.ega.html",
+      "cover": "covers/thunder-face.webp",
+      "playUrl": "/gallery/play/?id=thunder-face",
+      "group": "class",
+      "subject": "理科"
+    },
+    {
+      "id": "thunder-band",
+      "title": "雷までの距離を音で測る（顔と台詞のバー）",
+      "section": "teaching",
+      "lang": "ja",
+      "portable": "thunder-band.ega.html",
+      "play": "thunder-band.play.ega.html",
+      "cover": "covers/thunder-band.webp",
+      "playUrl": "/gallery/play/?id=thunder-band",
+      "group": "class",
+      "subject": "理科"
+    },
+    {
+      "id": "heikin-chuouchi",
+      "title": "平均と中央値は「ズレの測り方」で決まる",
+      "section": "teaching",
+      "lang": "ja",
+      "portable": "heikin-chuouchi.ega.html",
+      "play": "heikin-chuouchi.play.ega.html",
+      "cover": "covers/heikin-chuouchi.webp",
+      "playUrl": "/gallery/play/?id=heikin-chuouchi",
+      "group": "class",
+      "subject": "数学"
+    },
+    {
+      "id": "rashomon",
+      "title": "芥川龍之介「羅生門」を読む",
+      "section": "teaching",
+      "lang": "ja",
+      "portable": "rashomon.ega.html",
+      "play": "rashomon.play.ega.html",
+      "cover": "covers/rashomon.webp",
+      "playUrl": "/gallery/play/?id=rashomon",
+      "group": "class",
+      "subject": "国語"
+    },
+    {
       "id": "bayes",
       "title": "Bayes' theorem",
       "section": "teaching",
