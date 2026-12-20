@@ -1,6 +1,6 @@
 {
-  "release": "samples-v0.6.24",
-  "download_base": "https://github.com/egatari/examples/releases/download/samples-v0.6.24/",
+  "release": "samples-v0.7.0",
+  "download_base": "https://github.com/egatari/examples/releases/download/samples-v0.7.0/",
   "sections": [
     {
       "id": "intro",

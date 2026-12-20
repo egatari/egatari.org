@@ -1,205 +1,205 @@
 {
   "repo": "egatari/examples",
-  "tag": "samples-v0.6.24",
-  "sums": "dc7adb7766d28dc81db8cb605e83e31f2c6fe5a63526dbadf504d327e5da1f44",
+  "tag": "samples-v0.7.0",
+  "sums": "d92e52f347189d6528eb05971c68efb3bdd0f74c3e2483dcba93c3fce580637d",
   "lessons": [
     {
       "id": "egatari-intro",
       "file": "egatari-intro.play.ega.html",
-      "sha256": "684eb32d83e64440b9574d97c4cb959a3ed3d7ce9edfca4e49cd934eddeeac9c",
-      "size": 2901492,
+      "sha256": "5b212a94bdb1ed027943f11a99c581d6687b81bc2a514be09ef38a2ce27243b3",
+      "size": 3009763,
       "title": "Egatari の紹介",
       "lang": "ja"
     },
     {
       "id": "egatari-intro-en",
       "file": "egatari-intro-en.play.ega.html",
-      "sha256": "3e21c26cd59056056138beaed6dfb89fd75be8e6c2db043ff4d690fd97884db3",
-      "size": 1172343,
+      "sha256": "c7e5860def824931a6c0daa7a852d503e6e8cbf828af1a16bd63b77ef846ebd1",
+      "size": 1271322,
       "title": "Introducing Egatari",
       "lang": "en"
     },
     {
       "id": "parts-showcase",
       "file": "parts-showcase.play.ega.html",
-      "sha256": "b1d8c8b9804143d8651cec71a406988ac3141eb232cb8d7bfc0c9f60c52a91ab",
-      "size": 4148088,
+      "sha256": "3468d7f487fd06bf3aca350053fe5def9f99336472e3c97f77b13045fc3d7615",
+      "size": 4275714,
       "title": "パーツ図鑑",
       "lang": "ja"
     },
     {
       "id": "studio-howto",
       "file": "studio-howto.play.ega.html",
-      "sha256": "e0dec8bb6c0c3bd2fb2e27339cafab6f22925bde8bd47418ad9f4dd64efded2c",
-      "size": 3065118,
+      "sha256": "9f20a7f905c146261244ff42066413394cbf3c3871c7ca908f31e1e716ad8fe2",
+      "size": 3180765,
       "title": "Studio で始める絵語り（ガイドブック）",
       "lang": "ja"
     },
     {
       "id": "moon-phases",
       "file": "moon-phases.play.ega.html",
-      "sha256": "2ac0b8cc11194cfb9e379cea08a16fe36321ee8b130a7077f872e447b23eaa2f",
-      "size": 1292930,
+      "sha256": "47f8ca9c2f51c7593ed5ab16d911bdfff535854fe0ef8ccac63236f7e970f83e",
+      "size": 1407861,
       "title": "月の満ち欠け",
       "lang": "ja"
     },
     {
       "id": "chords",
       "file": "chords.play.ega.html",
-      "sha256": "8fa99f6316ae3987dc89cc92087559aab1e92d28392be588369a84c577ee804c",
-      "size": 1256665,
+      "sha256": "010670d0ec04f877b3d63f02b6e2c612aa836fc704933325c3a697fbee15fa80",
+      "size": 1367921,
       "title": "和音のしくみ",
       "lang": "ja"
     },
     {
       "id": "tsurezure-ninnaji",
       "file": "tsurezure-ninnaji.play.ega.html",
-      "sha256": "98db575442ffca091bccba10b2e24207993365c6f4438f0f7bd461812864ba8d",
-      "size": 3494269,
+      "sha256": "b9076bc281c65ec0e01eb441153a337e1ae2332bd0e7c51e0c8377fa09612287",
+      "size": 3636439,
       "title": "『徒然草』仁和寺にある法師",
       "lang": "ja"
     },
     {
       "id": "sentence-structure",
       "file": "sentence-structure.play.ega.html",
-      "sha256": "0109d3dbc092a91bd08d6aaea64e902aca561807b7cb30c61e2089ab5ffae1a3",
-      "size": 1297023,
+      "sha256": "91ae901da1c5791cade077181779a9ee7b85d12d73681b94ee4caec9c3194378",
+      "size": 1421900,
       "title": "英文の構造",
       "lang": "ja"
     },
     {
       "id": "for-loop",
       "file": "for-loop.play.ega.html",
-      "sha256": "74d697c5fab9bf2fa167083e78dcd07d9e56fa90c7e90847787fb7dee97ce5c6",
-      "size": 1230141,
+      "sha256": "502cab92204124203532bfd0f3ce9b37bb02f086cdab7e084481196f66719dc9",
+      "size": 1341539,
       "title": "for 文で合計と平均を求める",
       "lang": "ja"
     },
     {
       "id": "huffman",
       "file": "huffman.play.ega.html",
-      "sha256": "bf4edfa43a0898879791ccd8726477d6ebdfc3b58a443efda589eecec2dfedf8",
-      "size": 1766552,
+      "sha256": "cf50a1283ef18e17fa7bf3deadb92c909e313b38eb60cf974fbcf03f5c381bb1",
+      "size": 1913429,
       "title": "ハフマン符号",
       "lang": "ja"
     },
     {
       "id": "bayes",
       "file": "bayes.play.ega.html",
-      "sha256": "66b15cab227da05a4b8caeb761cca3c6f0af5cfdd651e33d64303b9c360df63a",
-      "size": 1225296,
+      "sha256": "72b7bc4b3b3d499e347220a34d82b918a0e2f082acebe7078e07b47cdba0db99",
+      "size": 1336714,
       "title": "Bayes' theorem",
       "lang": "en"
     },
     {
       "id": "vectors",
       "file": "vectors.play.ega.html",
-      "sha256": "70718e33375a7a4db0a588fb30df7e8acd5306f8fbcdc6cc63c44e22d7ed2c25",
-      "size": 1176734,
+      "sha256": "cd5e96d0fc410a6efc5ad56724757a855668e8177c38797ea149cb2ca8e0e3df",
+      "size": 1293094,
       "title": "内積・正射影と 1 次変換",
       "lang": "ja"
     },
     {
       "id": "classify-cv",
       "file": "classify-cv.play.ega.html",
-      "sha256": "5bdff51bde4a0abe7068d5d54c36f5df905a2eaa203f97878f2d31915757e785",
-      "size": 1320743,
+      "sha256": "2d1e8e78e3ab8df49d13d546278e32655ed69a8444acd4f5b50717a8534840cb",
+      "size": 1431599,
       "title": "分類の境界と交差検証",
       "lang": "ja"
     },
     {
       "id": "research-position",
       "file": "research-position.play.ega.html",
-      "sha256": "4cb2bbc9d5a04bafef995d2bd46953c225ed27a74d9567c378818a485f586bbf",
-      "size": 4015219,
+      "sha256": "57fcb6c73051d7150b1ceab0b1e15747f2d92fa9322be9b950a2382e2e19fb47",
+      "size": 4140809,
       "title": "売上の止まり方から、欠品を先に知る（研究の位置づけ）",
       "lang": "ja"
     },
     {
       "id": "population",
       "file": "population.play.ega.html",
-      "sha256": "f94167978e6f974e8f54c51d59f3c348eabec96497480c1783bc53f1a9f4ed44",
-      "size": 1948857,
+      "sha256": "962e5618714e151a7db24fd347704df88d6894345dbb59ec1d154f761892c127",
+      "size": 2075108,
       "title": "日本の人口の移り変わり",
       "lang": "ja"
     },
     {
       "id": "climate-graph",
       "file": "climate-graph.play.ega.html",
-      "sha256": "23b69454bb195902d6ddbb1100a9f9a8dbe20f2929a69995e6d0b71cf60bbfa4",
-      "size": 2768264,
+      "sha256": "46d886037ab7766a7d800ee5709de6e2009eb8e5070194899f4c6675a7aa6591",
+      "size": 2874743,
       "title": "雨温図を読む",
       "lang": "ja"
     },
     {
       "id": "live-birthday",
       "file": "live-birthday.play.ega.html",
-      "sha256": "f8d484484f686f05254fe8156f12aa18bd4c56b1e5e17ff76e43203b4a19e8eb",
-      "size": 1319034,
+      "sha256": "8e13ef32775af89a5cc3bff47a8cccbb6a3a5d3914dd1583b3294346856cfd47",
+      "size": 1428455,
       "title": "40 人のクラスに、同じ誕生日の 2 人はいる？",
       "lang": "ja"
     },
     {
       "id": "genai-guideline",
       "file": "genai-guideline.play.ega.html",
-      "sha256": "545843ad4cc7cbf533c816bbc414f46ee299f7c55138602cfc7bcd9fb7af0d4a",
-      "size": 1745754,
+      "sha256": "816bce24ad3f397792d3819e72ad729d2ee910bcb5c1b49bc9664af2b806c838",
+      "size": 1858001,
       "title": "生成AIの利活用ガイドラインを読む",
       "lang": "ja"
     },
     {
       "id": "quarterly-report",
       "file": "quarterly-report.play.ega.html",
-      "sha256": "9e0df8f51400b4e333bc5c94ba6725f88edb6594fc7960aa805c5a88307dbd4f",
-      "size": 1409104,
+      "sha256": "ee983f422f4afc360570b061a5220edbd11a5b940a66a544d1fdf22b955d03ce",
+      "size": 1522800,
       "title": "第 3 四半期 業績報告",
       "lang": "ja"
     },
     {
       "id": "security-training",
       "file": "security-training.play.ega.html",
-      "sha256": "e091ddbffca966881dea48ab52ccfbdfeaac30605519f8cb0ebf1ff33929333b",
-      "size": 1387810,
+      "sha256": "b0346a6d0c03ceb1fd8931eaf4f9c7c787328907338e107733874d884c1897aa",
+      "size": 1510450,
       "title": "情報セキュリティ研修",
       "lang": "ja"
     },
     {
       "id": "kintai-howto",
       "file": "kintai-howto.play.ega.html",
-      "sha256": "5587567fb912741f14c2220ec9f03341854dd0e53738e2b92f5f44b9cf0230f5",
-      "size": 3856827,
+      "sha256": "234efd847597128880b93914218ea4522a8b7ff173ef10d9af64954a2d361742",
+      "size": 3989597,
       "title": "勤怠システムの使い方",
       "lang": "ja"
     },
     {
       "id": "city-budget-ja",
       "file": "city-budget-ja.play.ega.html",
-      "sha256": "202d411bb5b340c337cb610a1920e0671bd72ce34ade4fd71a79e43073f01535",
-      "size": 1296884,
+      "sha256": "798ce79dbfcf2608975b435959986331f1a0522f6dd40d5bab8185e5602c122e",
+      "size": 1407985,
       "title": "A 市の予算 2027 年度",
       "lang": "ja"
     },
     {
       "id": "city-budget-en",
       "file": "city-budget-en.play.ega.html",
-      "sha256": "e80d031a6590a019beecd69e98b88b9e6395613aeb9a91228465b688b70dfc5a",
-      "size": 1180509,
+      "sha256": "86f4b0a1316e32730e035f394391dec5ac5ba11416ee3fa7ad3ef593525b6adf",
+      "size": 1279488,
       "title": "City A budget 2027",
       "lang": "en"
     },
     {
       "id": "hand-hygiene",
       "file": "hand-hygiene.play.ega.html",
-      "sha256": "5bd8fe325aea478ccd86606eab0da5f1add0dbf342668bf856b46b66e89538bd",
-      "size": 1356892,
+      "sha256": "8dfe08bc012d28b8c6c81bb2b0b137338f9f291b1e8e796bc5732d143c35560b",
+      "size": 1480382,
       "title": "手指衛生の 5 つのタイミング",
       "lang": "ja"
     },
     {
       "id": "hazard-map",
       "file": "hazard-map.play.ega.html",
-      "sha256": "e38b31673e478b9a69ebb25f18b528bab2a6b21c43201c3140997e057ed6ae81",
-      "size": 1385450,
+      "sha256": "6f65dbd8d8623152ccd8d22e1bfd186619c81a8806f6ab120815a0f6e7cf7ac6",
+      "size": 1513936,
       "title": "大雨のとき、どこへ逃げる？",
       "lang": "ja"
     }
