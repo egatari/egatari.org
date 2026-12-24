@@ -1,9 +1,9 @@
 {
-  "studio": "0.6.26",
-  "commit": "aec1c4b1b626db9b7472372422b0a8ce48ddf631",
-  "version": "0.6.26-aec1c4b1b6",
+  "studio": "0.7.0",
+  "commit": "f84408ebd3b553fcff64eab58f2a09e0b0ea9ec7",
+  "version": "0.7.0-f84408ebd3",
   "sha256": {
-    "site-play.js": "2046aee5807fe5402f40ae534dd3ce41e43dc6ef79287305fe795af2fb052666",
+    "site-play.js": "8195763dfdd7e894bfe2814e33354cdd028af8d05ec351007798d79e5faf812e",
     "site-play.css": "5a0165a9c6ad3883480a425f4038af161ec22f107d90257c9b0278487eb5168b"
   },
   "pageCsp": "default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src data: blob:; connect-src 'self'; worker-src 'none'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"
