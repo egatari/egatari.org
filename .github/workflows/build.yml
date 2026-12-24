@@ -86,6 +86,13 @@ jobs:
       - name: Prove the new build serves every spec URL the old build does
         run: python3 tools/compare-urls.py spec-site _site src "$SPEC_TAG"
 
+      - name: Write the number of parts and the parts library version from the newest Egatari Studio release
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          python3 tools/studio-stats.py --self-test
+          python3 tools/studio-stats.py _site
+
       - name: Fetch the sample lessons pinned by src/gallery/samples.lock.json (checked byte for byte; written as /gallery/files/<id>.ega.bin)
         run: python3 tools/gallery_files.py fetch _site
 
